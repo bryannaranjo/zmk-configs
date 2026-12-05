@@ -39,9 +39,9 @@ layers:
   - {t: \, h: RSHIFT}
   - LEFT GUI
   - {t: ↹, h: LEFT ALT}
-  - {t: ⏎, h: LOW}
+  - {t: '0', h: BAS}
   - BACKSPACE
-  - {t: ␣, h: RAI}
+  - {t: '0', h: BAS}
   - RWIN
   Colemak:
   - ↹
